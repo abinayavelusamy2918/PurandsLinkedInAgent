@@ -1,0 +1,330 @@
+[
+  {
+    "trend": {
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "category": "AI startups",
+      "rank": 1,
+      "rationale": "This move by AWS to enable on-premises deployment of Anthropic's Claude through AI Factories is significant for businesses seeking more control over AI workloads, particularly in retention marketing where data privacy and control are crucial. It signals a trend towards more flexible AI deployments.",
+      "signals": [
+        "On-premises AI deployments becoming viable",
+        "Increased enterprise control over AI data processing",
+        "Potential for improved data privacy and compliance"
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "claim": "AWS is enabling on-premises deployment of Anthropic's Claude.",
+        "support": "The article from TechCrunch confirms AWS is offering Anthropic's Claude for on-premises deployment, indicating a trend towards more flexible AI deployments.",
+        "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "AWS's move aligns with growing demand for on-premises AI solutions to meet data privacy and compliance needs."
+    ],
+    "risks": [
+      "Adoption barriers due to integration complexity and cost.",
+      "Potential competition from other cloud providers offering similar solutions."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Meta expands AI labeling requirements on Instagram",
+      "category": "AI industry",
+      "rank": 2,
+      "rationale": "Meta's new rules for AI-generated content on Instagram are important as they set a precedent for transparency in AI content. This impacts how brands communicate authentically with customers, which is crucial for retention marketing strategies.",
+      "signals": [
+        "Growing regulatory focus on AI transparency",
+        "Impact on brand communication strategies",
+        "Potential changes in content marketing practices"
+      ],
+      "sources": [
+        "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+        "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "claim": "Meta is implementing stricter AI-generated content labeling on Instagram.",
+        "support": "Both articles from The Verge and TechCrunch report on Meta's initiative to enforce labeling of AI-generated content for transparency.",
+        "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "Meta's move is part of a broader industry trend towards transparency and accountability in AI-generated content."
+    ],
+    "risks": [
+      "Potential pushback from content creators and influencers.",
+      "Challenges in effectively enforcing labeling requirements."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model",
+      "category": "AI industry",
+      "rank": 3,
+      "rationale": "Alibaba's release of a full-duplex voice model is pivotal for enhancing real-time customer interactions, especially in APAC where mobile and voice commerce are on the rise. This can significantly impact customer engagement strategies.",
+      "signals": [
+        "Advancements in voice AI technology",
+        "Increased adoption of voice commerce",
+        "Implications for real-time customer interaction"
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "claim": "Alibaba released Qwen-Audio-3.1-Live, a full-duplex voice model.",
+        "support": "MarkTechPost confirms the release and discusses its capabilities in enhancing customer interactions.",
+        "url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "Full-duplex models like Alibaba's are increasingly being adopted for interactive voice applications."
+    ],
+    "risks": [
+      "Technical challenges in integration with existing systems.",
+      "Privacy concerns over real-time voice processing."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "category": "AI startups",
+      "rank": 4,
+      "rationale": "Jio's venture with Accenture underscores its ambition to enter the global AI market, leveraging its APAC strengths. This could lead to new AI-driven solutions in retention marketing, impacting global strategies.",
+      "signals": [
+        "Expansion of APAC companies into global markets",
+        "Potential for new AI-driven marketing solutions",
+        "Collaboration between major industry players"
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "claim": "Jio is entering the U.S. AI market through a venture with Accenture.",
+        "support": "TechCrunch reports on Jio's $480M venture with Accenture to target the U.S. enterprise AI market.",
+        "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "Jio's expansion into the U.S. AI market highlights the growing influence of APAC companies globally."
+    ],
+    "risks": [
+      "Potential regulatory hurdles in the U.S. market.",
+      "Competitive pressure from established U.S. AI companies."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Google launches Gemini 4 Live voice model",
+      "category": "AI industry",
+      "rank": 5,
+      "rationale": "Google's new voice AI model, which is significantly faster, can enhance customer service interactions and real-time engagement, crucial for retention marketing strategies in APAC's mobile-first markets.",
+      "signals": [
+        "Significant improvements in voice AI capabilities",
+        "Potential for enhanced customer service interactions",
+        "Impact on real-time engagement strategies"
+      ],
+      "sources": [
+        "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "claim": "Google launched the Gemini 4 Live voice model.",
+        "support": "Both sources confirm the launch of Google's Gemini 4 Live, emphasizing its speed and potential for real-time applications.",
+        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "The launch of Gemini 4 Live is part of Google's ongoing efforts to enhance AI-driven customer service solutions."
+    ],
+    "risks": [
+      "Implementation challenges in diverse linguistic environments.",
+      "Potential over-reliance on AI in customer service operations."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Pinterest enhances AI tools in time for the holidays",
+      "category": "AI industry",
+      "rank": 6,
+      "rationale": "Pinterest's enhancement of its AI tools for the holiday season reflects the increasing reliance on AI to drive consumer engagement and sales, aligning with retention marketing objectives.",
+      "signals": [
+        "AI-driven consumer engagement during peak seasons",
+        "Use of AI for personalized shopping experiences",
+        "Implications for holiday season sales strategies"
+      ],
+      "sources": [
+        "https://www.retaildive.com/news/pinterest-ai-tools-holidays-wishlists-product-comparison-deals/875655/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "Pinterest has enhanced its AI tools for the holiday season.",
+        "support": "Retail Dive reports on Pinterest's updates to its AI tools aimed at improving consumer engagement during the holidays.",
+        "url": "https://www.retaildive.com/news/pinterest-ai-tools-holidays-wishlists-product-comparison-deals/875655/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "Pinterest's AI enhancements are part of broader industry efforts to capitalize on peak shopping periods through technology."
+    ],
+    "risks": [
+      "Technical issues could disrupt user experience during a critical sales period.",
+      "Over-reliance on AI might reduce the perceived authenticity of interactions."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+      "category": "AI startups",
+      "rank": 7,
+      "rationale": "Amazon's release of a massive open-weight model for agentic coding suggests a shift towards more sophisticated AI applications in marketing operations, potentially impacting retention strategies.",
+      "signals": [
+        "Adoption of advanced AI models in marketing",
+        "Potential for more sophisticated marketing operations",
+        "Increased AI-driven automation in retention marketing"
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "Amazon has released Ergo, a 1.1T open-weight MoE model.",
+        "support": "MarkTechPost details the release of Amazon's Ergo model, noting its potential applications in complex AI-driven tasks.",
+        "url": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "Such models represent a trend towards more capable AI systems in various domains, including marketing."
+    ],
+    "risks": [
+      "High resource requirements might limit accessibility for smaller companies.",
+      "Complexity in model deployment and integration could be a barrier."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+      "category": "AI industry",
+      "rank": 8,
+      "rationale": "DoorDash's significant cost reduction in AI search operations showcases the potential for AI to optimize operational efficiency, which is crucial for cost-effective retention marketing strategies.",
+      "signals": [
+        "Cost optimization in AI operations",
+        "Potential efficiency gains in marketing operations",
+        "Impact on cost-effective retention strategies"
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "claim": "DoorDash has cut LLM search costs by 98% using an MCP Search Gateway.",
+        "support": "MarkTechPost discusses DoorDash's implementation of the MCP Search Gateway, highlighting the dramatic cost reductions achieved.",
+        "url": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/"
+      }
+    ],
+    "statistics": [
+      "DoorDash achieved a 98% reduction in LLM search costs."
+    ],
+    "examples": [],
+    "recent_news": [
+      "Such cost reductions are a key example of how AI can drive operational efficiencies and improve profitability."
+    ],
+    "risks": [
+      "Reliance on cost-cutting measures might limit innovation.",
+      "Unforeseen technical issues could negate cost savings."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "category": "AI startups",
+      "rank": 9,
+      "rationale": "OpenAI's introduction of the Dots agent to ChatGPT Plus represents an advancement in conversational AI, which can enhance customer engagement strategies crucial for retention marketing.",
+      "signals": [
+        "Advancements in conversational AI",
+        "Enhanced capabilities for customer engagement",
+        "Implications for retention marketing strategies"
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "claim": "OpenAI introduced the Dots agent to ChatGPT Plus.",
+        "support": "TechCrunch covers the rollout of the Dots agent, which enhances conversational capabilities within ChatGPT Plus.",
+        "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "OpenAI's enhancements are part of a broader push to improve AI-driven customer interaction."
+    ],
+    "risks": [
+      "Over-reliance on AI could diminish human elements in customer interactions.",
+      "Potential privacy concerns with enhanced AI capabilities."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  }
+]
