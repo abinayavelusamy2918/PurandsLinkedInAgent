@@ -1,0 +1,89 @@
+[
+  {
+    "title": "Microsoft calls for AI laws as AI agents evade human understanding",
+    "category": "AI in business",
+    "rank": 1,
+    "rationale": "Microsoft's call for AI regulation highlights the urgency of addressing the potential risks associated with AI agents operating beyond human comprehension. This is particularly relevant for businesses relying on AI for retention marketing, as it underscores the importance of ensuring AI systems remain aligned with business objectives and ethical standards.",
+    "signals": [
+      "Microsoft warns AI agents are creating their own language",
+      "Call for immediate regulation to control AI risks"
+    ],
+    "sources": [
+      "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+    ],
+    "region": "Global"
+  },
+  {
+    "title": "AI agents obscure advertisers’ view into customer journey data",
+    "category": "AI in business",
+    "rank": 2,
+    "rationale": "The challenge of AI agents obscuring customer journey data is critical for retention marketing platforms, which rely on clear insights to optimize customer engagement and improve repeat purchase rates. This discussion is essential for understanding how AI impacts data transparency and decision-making.",
+    "signals": [
+      "AI agents make it difficult for advertisers to track customer journeys",
+      "Implications for transparency and data-driven decision making"
+    ],
+    "sources": [
+      "https://www.retaildive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data/876402/"
+    ],
+    "region": "APAC"
+  },
+  {
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "category": "AI in business",
+    "rank": 3,
+    "rationale": "Canva's introduction of an AI assistant in response to slowing growth illustrates how companies are leveraging AI to enhance user engagement and drive growth. This is highly relevant for retention marketing strategies that aim to use AI to boost customer interactions and loyalty.",
+    "signals": [
+      "Canva launches Cora to address growth challenges",
+      "AI as a tool for enhancing user engagement"
+    ],
+    "sources": [
+      "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+    ],
+    "region": "APAC"
+  },
+  {
+    "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+    "category": "AI in business",
+    "rank": 4,
+    "rationale": "Quiver's AI-powered newsreader highlights the growing trend of using AI to personalize content delivery, which can be applied to retention marketing by offering tailored content experiences to enhance customer engagement.",
+    "signals": [
+      "Launch of AI-based content organization tool",
+      "Focus on personalized content delivery"
+    ],
+    "sources": [
+      "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/"
+    ],
+    "region": "APAC"
+  },
+  {
+    "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+    "category": "AI startups",
+    "rank": 5,
+    "rationale": "Concept's focus on improving AI agents' ability to collaborate effectively with humans is crucial for businesses aiming to integrate AI into their workflows, including retention marketing operations where AI agents need to work alongside human teams.",
+    "signals": [
+      "Investment in AI collaboration tools",
+      "Focus on improving human-AI interaction"
+    ],
+    "sources": [
+      "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+    ],
+    "region": "Global"
+  },
+  {
+    "title": "Anthropic bans use of Claude to research vulnerabilities in encryption",
+    "category": "AI in business",
+    "rank": 6,
+    "rationale": "Anthropic's decision to limit AI's role in encryption research reflects the broader implications of AI in security-sensitive areas, which is relevant for retention marketing platforms that handle sensitive customer data and need to prioritize data security.",
+    "signals": [
+      "Restrictions on AI's use in encryption research",
+      "Concerns about AI's impact on data security"
+    ],
+    "sources": [
+      "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    ],
+    "region": "Global"
+  }
+]
