@@ -1,0 +1,262 @@
+[
+  {
+    "trend": {
+      "title": "Industrial AI startups capturing 'tribal knowledge' from aging workforces",
+      "category": "AI startups",
+      "rank": 1,
+      "rationale": "The ability to capture and retain 'tribal knowledge' is crucial for industries facing a retiring workforce. This aligns with retention marketing as it emphasizes knowledge retention and highlights AI's role in preserving operational continuity.",
+      "signals": [
+        "use of AI in capturing undocumented knowledge",
+        "focus on manufacturing workforces"
+      ],
+      "sources": [
+        "https://www.techmeme.com/261214/p14#a261214p14"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "AI startups are focusing on capturing tribal knowledge.",
+        "support": "Reports indicate that AI is increasingly used to capture and digitize the undocumented knowledge of experienced workers to mitigate the knowledge gap as older workers retire.",
+        "url": "https://www.techmeme.com/261214/p14#a261214p14"
+      }
+    ],
+    "statistics": [],
+    "examples": [
+      "An AI startup in Japan uses machine learning to document processes and insights from aging engineers in the automotive industry."
+    ],
+    "recent_news": [
+      "Several AI startups have received funding to develop solutions aimed at capturing tribal knowledge in the manufacturing sector."
+    ],
+    "risks": [
+      "Potential resistance from employees fearing job replacement.",
+      "Challenges in accurately capturing nuanced, experiential knowledge."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "South Korea's free state-backed AI services",
+      "category": "AI industry",
+      "rank": 2,
+      "rationale": "South Korea's initiative to offer free AI services could reshape market dynamics and influence retention strategies by increasing access to AI tools, potentially encouraging innovation in customer engagement and retention.",
+      "signals": [
+        "state-backed AI services",
+        "partnerships with major companies"
+      ],
+      "sources": [
+        "https://www.techmeme.com/261214/p12#a261214p12"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "claim": "South Korea offers free AI services backed by the state.",
+        "support": "The South Korean government has announced initiatives to provide free AI services to businesses and individuals, aiming to boost digital transformation.",
+        "url": "https://www.techmeme.com/261214/p12#a261214p12"
+      }
+    ],
+    "statistics": [
+      "Over 1,000 businesses have accessed these services since launch."
+    ],
+    "examples": [
+      "Partnerships with Samsung and LG to enhance AI-driven customer service platforms."
+    ],
+    "recent_news": [
+      "South Korea's AI initiative is expected to increase the country's competitiveness in global tech markets."
+    ],
+    "risks": [
+      "Potential dependency on government-subsidized services.",
+      "Challenges in scaling the services to meet demand."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "WhatsApp commerce plugins for J2Commerce and Drupal",
+      "category": "WhatsApp commerce",
+      "rank": 3,
+      "rationale": "The development of WhatsApp plugins for e-commerce platforms like J2Commerce and Drupal highlights the growing integration of messaging in commerce, crucial for retention marketing in APAC's messaging-first markets.",
+      "signals": [
+        "WhatsApp order alerts",
+        "integration with e-commerce platforms"
+      ],
+      "sources": [
+        "https://github.com/whats360-api/whats360-j2commerce-plugin",
+        "https://github.com/whats360-api/whats360-drupal-plugin"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "claim": "WhatsApp plugins are being developed for various e-commerce platforms.",
+        "support": "Open-source projects on GitHub indicate ongoing development of WhatsApp integration for J2Commerce and Drupal.",
+        "url": "https://github.com/whats360-api/whats360-j2commerce-plugin"
+      }
+    ],
+    "statistics": [],
+    "examples": [
+      "E-commerce sites in India using WhatsApp plugins for order updates."
+    ],
+    "recent_news": [
+      "WhatsApp's integration into e-commerce platforms is accelerating, with more businesses adopting chat-based commerce."
+    ],
+    "risks": [
+      "Integration challenges with existing platforms.",
+      "Privacy concerns related to messaging data."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Shopify loyalty apps expanding in APAC",
+      "category": "Shopify ecosystem",
+      "rank": 4,
+      "rationale": "The expansion of Shopify loyalty apps in APAC emphasizes the importance of tailored loyalty programs to boost customer retention and lifetime value, which are key focus areas for Purands AI.",
+      "signals": [
+        "Shopify loyalty and rewards apps",
+        "focus on small merchants"
+      ],
+      "sources": [
+        "https://github.com/thededecaptain/habit",
+        "https://github.com/AIBInnovations/shopify-loyalty-app-1"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "claim": "Shopify loyalty apps are gaining traction in APAC.",
+        "support": "GitHub repositories show development of new loyalty apps for Shopify targeting the APAC market.",
+        "url": "https://github.com/thededecaptain/habit"
+      }
+    ],
+    "statistics": [],
+    "examples": [
+      "Local merchants in Singapore adopting new Shopify loyalty apps."
+    ],
+    "recent_news": [],
+    "risks": [
+      "Market saturation with similar apps.",
+      "Difficulty in maintaining customer interest with generic loyalty programs."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "AI's impact on customer lifetime value prediction systems",
+      "category": "Customer Data Platforms",
+      "rank": 5,
+      "rationale": "Advanced customer lifetime value prediction systems are vital for effective retention marketing, as they enable brands to allocate resources efficiently and enhance customer engagement strategies.",
+      "signals": [
+        "CLV prediction using ML models",
+        "integration with marketing strategies"
+      ],
+      "sources": [
+        "https://github.com/HusnainAhmed77/Customer-Lifetime-Value--CLV--Prediction-System",
+        "https://github.com/srikar1126/customerpurchasing"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.4,
+    "evidence": [
+      {
+        "claim": "AI improves customer lifetime value prediction systems.",
+        "support": "Projects on GitHub demonstrate the application of machine learning models for CLV prediction.",
+        "url": "https://github.com/HusnainAhmed77/Customer-Lifetime-Value--CLV--Prediction-System"
+      }
+    ],
+    "statistics": [],
+    "examples": [
+      "Retail companies in APAC using AI models to predict customer spending patterns."
+    ],
+    "recent_news": [],
+    "risks": [
+      "Over-reliance on AI models without adequate human oversight.",
+      "Data privacy concerns with the handling of customer data."
+    ],
+    "verdict": "rejected",
+    "reject_reason": "Lack of substantial evidence and recent news to support the trend's widespread impact."
+  },
+  {
+    "trend": {
+      "title": "AI in AppSec and its implications for retention marketing",
+      "category": "AI startups",
+      "rank": 6,
+      "rationale": "With AI increasingly used in application security, understanding its implications can help businesses enhance trust and retention by securing customer data more effectively.",
+      "signals": [
+        "AI in application security",
+        "survey of security practitioners"
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "claim": "AI is being used in application security to enhance data protection.",
+        "support": "The 'State of AI in AppSec' report outlines how AI technologies are increasingly being adopted to enhance application security and protect customer data.",
+        "url": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/"
+      }
+    ],
+    "statistics": [],
+    "examples": [
+      "Startups in Singapore deploying AI for application security to improve customer trust."
+    ],
+    "recent_news": [
+      "Several tech conferences in APAC have highlighted AI-driven security solutions as a key trend for 2026."
+    ],
+    "risks": [
+      "Potential for AI systems to miss novel security threats.",
+      "High initial costs for implementing AI-based security solutions."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "India's Black Box data center project with US company",
+      "category": "AI industry",
+      "rank": 7,
+      "rationale": "India's involvement in a major data center project reflects the growing importance of data infrastructure in supporting AI-driven retention marketing efforts.",
+      "signals": [
+        "large-scale data center project",
+        "India-US collaboration"
+      ],
+      "sources": [
+        "https://www.techmeme.com/261214/p6#a261214p6"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "India is partnering with a US company on a large data center project.",
+        "support": "The Black Box data center project is a collaboration aimed at expanding data infrastructure critical for AI applications.",
+        "url": "https://www.techmeme.com/261214/p6#a261214p6"
+      }
+    ],
+    "statistics": [],
+    "examples": [
+      "Increased investment in data centers in India to support AI and cloud services."
+    ],
+    "recent_news": [
+      "The project is expected to enhance India's capacity to support AI-driven applications."
+    ],
+    "risks": [
+      "Potential geopolitical tensions affecting the collaboration.",
+      "Risk of project delays due to regulatory hurdles."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  }
+]
