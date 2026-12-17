@@ -1,0 +1,274 @@
+[
+  {
+    "trend": {
+      "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+      "category": "AI startups",
+      "rank": 1,
+      "rationale": "Alibaba's launch of OpenGuardrail is significant for AI startups and retention marketing. It offers a framework for safely deploying AI in sensitive operations, which can be crucial for maintaining customer trust and compliance in regions with stringent data regulations like APAC.",
+      "signals": [
+        "Open-source release",
+        "Focus on evidence-based AI control",
+        "Potential for increasing AI adoption in regulated industries"
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "claim": "Alibaba Open-Sources OpenGuardrail",
+        "support": "Alibaba has officially announced the release of OpenGuardrail as an open-source project, aimed at providing evidence-based AI control for safer AI deployments.",
+        "url": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Open-source projects may face adoption challenges if not widely supported or documented.",
+      "There may be data privacy concerns associated with using open-source AI tools, especially in regulated industries."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
+      "category": "AI industry",
+      "rank": 2,
+      "rationale": "OpenAI's Skydive introduces real-time voice interaction with AI, which can enhance CRM and retention marketing by enabling more natural and efficient customer interactions. This can be especially impactful in mobile-first APAC markets.",
+      "signals": [
+        "Real-time voice interaction",
+        "Integration with popular platforms like Mac",
+        "Potential to improve customer engagement and reduce churn"
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "OpenAI Skydive enables real-time voice interaction with ChatGPT on Mac",
+        "support": "OpenAI has announced Skydive, which allows users to interact with ChatGPT via voice on Mac devices, enhancing the user experience.",
+        "url": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Voice interaction technology may face challenges with accent and language recognition.",
+      "Privacy concerns may arise from the use of voice data."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Meta's Muse Enhancements for Image and Video Generation",
+      "category": "AI industry",
+      "rank": 3,
+      "rationale": "Meta's Muse enhancements for creating images and videos can transform content marketing strategies, which are integral to retention marketing efforts. This has implications for brand engagement across platforms popular in APAC.",
+      "signals": [
+        "New AI capabilities in content creation",
+        "Potential to streamline marketing content production",
+        "Increase in multimedia engagement strategies"
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "claim": "Meta's Muse can now generate images and videos",
+        "support": "Meta has released updates to Muse, enhancing its capabilities in automated image and video generation.",
+        "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Quality of AI-generated content may not meet professional standards.",
+      "There may be ethical concerns about the use of AI in content creation."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "WhatsApp REST API Gateway Enhancements",
+      "category": "WhatsApp commerce",
+      "rank": 4,
+      "rationale": "Enhancements to WhatsApp's API gateway facilitate more seamless commerce operations and customer interactions on this critical platform in APAC. This can enhance retention strategies by improving customer service and transaction efficiency.",
+      "signals": [
+        "Improved API capabilities",
+        "Integration with multiple devices and commerce features",
+        "Enhanced customer interaction capabilities"
+      ],
+      "sources": [
+        "https://github.com/imtaqin/waxum"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.4,
+    "evidence": [
+      {
+        "claim": "Enhancements to WhatsApp's API gateway",
+        "support": "A repository on GitHub indicates updates to the API, but official confirmation or detailed documentation is lacking.",
+        "url": "https://github.com/imtaqin/waxum"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Without official documentation or release notes, the scope and impact of the enhancements are unclear.",
+      "There may be compatibility issues with existing systems."
+    ],
+    "verdict": "rejected",
+    "reject_reason": "Evidence is insufficient and lacks official confirmation or detailed explanation of the enhancements."
+  },
+  {
+    "trend": {
+      "title": "Shopify Loyalty App Developments",
+      "category": "Shopify ecosystem",
+      "rank": 5,
+      "rationale": "New developments in Shopify loyalty apps reflect ongoing innovation in the ecosystem, crucial for enhancing customer retention and engagement through personalized reward systems, particularly relevant in APAC's competitive retail markets.",
+      "signals": [
+        "Integration with Shopify's admin and discount systems",
+        "Focus on customer loyalty through tiered programs",
+        "Use of modern web frameworks for app development"
+      ],
+      "sources": [
+        "https://github.com/rodzainna/shopify-loyalty-app"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "claim": "Developments in Shopify loyalty apps",
+        "support": "The GitHub repository indicates development activity, but lacks comprehensive documentation on integration or impact.",
+        "url": "https://github.com/rodzainna/shopify-loyalty-app"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "The repository does not provide sufficient detail to assess the impact of the developments.",
+      "Adoption may be limited without clear benefits or proven outcomes."
+    ],
+    "verdict": "rejected",
+    "reject_reason": "Lacks sufficient evidence of significant impact or adoption in the Shopify ecosystem."
+  },
+  {
+    "trend": {
+      "title": "Google's Lyria 4 Music AI Model",
+      "category": "AI industry",
+      "rank": 6,
+      "rationale": "Google's Lyria 4 reflects advancements in AI's creative applications, which can be leveraged in marketing to enhance multimedia campaigns, a growing trend in retention marketing strategies.",
+      "signals": [
+        "New AI model for music creation",
+        "Focus on creative control and content personalization",
+        "Potential to enhance brand engagement through music"
+      ],
+      "sources": [
+        "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "Google announces Lyria 4 Music AI Model",
+        "support": "Google has officially announced Lyria 4, focusing on enhanced creative control for music generation.",
+        "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "AI-generated music may not align with brand identity or audience preferences.",
+      "Legal and ethical issues may arise from using AI-generated music."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Gemini Live Duplex 1 Launch",
+      "category": "AI startups",
+      "rank": 7,
+      "rationale": "Google's launch of Gemini Live Duplex 1, focusing on AI model deployment, highlights the importance of operationalizing AI in business contexts, which is crucial for AI startups aiming to integrate advanced AI capabilities.",
+      "signals": [
+        "Focus on deployment-aware AI solutions",
+        "Improved model efficiency and integration",
+        "Potential impact on AI-driven business operations"
+      ],
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "claim": "Google launches Gemini Live Duplex 1",
+        "support": "Google's official blog details the launch of Gemini Live Duplex 1, emphasizing its deployment-focused capabilities.",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Deployment challenges may arise for startups with limited resources.",
+      "Technical complexity could hinder adoption without sufficient support."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Amazon Tests Delivery Robots in Texas",
+      "category": "AI in business",
+      "rank": 8,
+      "rationale": "Amazon's robot testing for delivery operations in Texas showcases advancements in AI-driven logistics, which can improve efficiency and customer satisfaction, influencing retention strategies in retail.",
+      "signals": [
+        "Robots assisting delivery drivers",
+        "Potential to streamline logistics and reduce delivery times",
+        "Impact on customer satisfaction and repeat purchases"
+      ],
+      "sources": [
+        "https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "claim": "Amazon tests delivery robots in Texas",
+        "support": "Amazon is piloting delivery robots in Texas to assist drivers, aiming to enhance delivery efficiency and customer satisfaction.",
+        "url": "https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Technical failures or limitations could impact delivery reliability.",
+      "Public acceptance and regulatory hurdles may affect widespread adoption."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  }
+]
