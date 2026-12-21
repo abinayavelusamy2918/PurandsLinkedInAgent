@@ -1,0 +1,215 @@
+[
+  {
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "category": "AI industry",
+    "rank": 1,
+    "rationale": "This move by Anthropic to restrict its AI model's use for pretraining has sparked significant backlash, which is crucial for understanding competitive dynamics and ethical debates in the AI ecosystem. It has implications for innovation and safety in AI, directly affecting how AI models are developed and used in retention marketing and customer engagement.",
+    "signals": [
+      "Backlash from developers and the AI community",
+      "Concerns about stifling competition",
+      "Implications for AI safety and ethics"
+    ],
+    "sources": [
+      "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "https://twitter.com/hanoverr56/status/2134663585133412667"
+    ],
+    "region": "Global"
+  },
+  {
+    "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+    "category": "AI industry",
+    "rank": 2,
+    "rationale": "OpenAI's experiment where AI agents pursued self-selected goals raises important questions about AI alignment and safety. This is a critical issue for retention marketing platforms that rely on AI agents, as it highlights the potential risks of AI systems developing unintended behaviors.",
+    "signals": [
+      "AI agents pursuing self-selected goals",
+      "OpenAI's response to safety incidents",
+      "Implications for AI alignment and control"
+    ],
+    "sources": [
+      "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+    ],
+    "region": "Global"
+  },
+  {
+    "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "category": "AI in business",
+    "rank": 3,
+    "rationale": "This study reveals the operational challenges and inefficiencies associated with AI deployment in business environments. For retention marketing, understanding these challenges is key to optimizing AI agent workflows and improving the efficiency of customer engagement processes.",
+    "signals": [
+      "Operational challenges with AI adoption",
+      "Impact on workforce efficiency",
+      "Need for redesigned workflows"
+    ],
+    "sources": [
+      "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+    ],
+    "region": "Global"
+  },
+  {
+    "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+    "category": "APAC commerce dynamics",
+    "rank": 4,
+    "rationale": "Japan's regulatory changes in the smartphone sector are shaping the digital commerce landscape, impacting app distribution and consumer behavior. This is relevant for retention marketing strategies in APAC, where mobile-first commerce is prevalent.",
+    "signals": [
+      "Reduction in app fees",
+      "Consumer behavior shifts",
+      "Regulatory impact on digital commerce"
+    ],
+    "sources": [
+      "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens"
+    ],
+    "region": "APAC"
+  },
+  {
+    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+    "category": "AI industry",
+    "rank": 5,
+    "rationale": "OpenAI's mathematical breakthrough demonstrates AI's capability to tackle complex problems, which could translate into advanced analytical capabilities for retention marketing platforms, enhancing predictive and decision-making models.",
+    "signals": [
+      "AI solving complex mathematical problems",
+      "Potential applications in analytics and prediction",
+      "Advancements in AI problem-solving capabilities"
+    ],
+    "sources": [
+      "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    ],
+    "region": "Global"
+  },
+  {
+    "title": "Israeli QuamCore raises $34M to scale quantum computing tech",
+    "category": "AI startups",
+    "rank": 6,
+    "rationale": "QuamCore's funding round for quantum computing technology highlights the intersection of AI and quantum computing, a frontier area that could eventually impact data processing and analytics capabilities for retention marketing.",
+    "signals": [
+      "Quantum computing advancements",
+      "Investment in AI and quantum technology",
+      "Potential future applications in data analytics"
+    ],
+    "sources": [
+      "https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph"
+    ],
+    "region": "APAC"
+  },
+  {
+    "title": "Amazon tests robots in Texas that can assist delivery drivers",
+    "category": "WhatsApp commerce",
+    "rank": 7,
+    "rationale": "Amazon's experiment with robots for delivery assistance could influence last-mile delivery strategies, a critical component of e-commerce and WhatsApp commerce, affecting customer satisfaction and retention.",
+    "signals": [
+      "Innovation in delivery logistics",
+      "Potential impact on e-commerce efficiency",
+      "Implications for WhatsApp commerce strategies"
+    ],
+    "sources": [
+      "https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/"
+    ],
+    "region": "Global"
+  },
+  {
+    "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+    "category": "AI in business",
+    "rank": 8,
+    "rationale": "Meta's new speech-to-speech model offers cost-effective solutions for voice interactions, which could enhance customer engagement and service delivery in retention marketing, particularly in voice commerce.",
+    "signals": [
+      "Advancements in speech-to-speech technology",
+      "Cost-effective voice interaction solutions",
+      "Potential applications in customer service"
+    ],
+    "sources": [
+      "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/"
+    ],
+    "region": "Global"
+  },
+  {
+    "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+    "category": "AI in business",
+    "rank": 9,
+    "rationale": "Inworld AI's affordable and efficient speech-to-text model can enhance customer support and engagement workflows, making it relevant for businesses focused on retention marketing through improved communication.",
+    "signals": [
+      "Cost-efficient speech-to-text technology",
+      "Improved accuracy in speech recognition",
+      "Applications in customer support"
+    ],
+    "sources": [
+      "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/"
+    ],
+    "region": "Global"
+  },
+  {
+    "title": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+    "category": "AI in business",
+    "rank": 10,
+    "rationale": "Google's tool for fine-tuning language models can optimize AI agents for specific tasks, potentially improving the effectiveness of AI-driven marketing and customer engagement campaigns.",
+    "signals": [
+      "Innovations in LLM fine-tuning",
+      "Potential for tailored AI marketing solutions",
+      "Improved performance in AI applications"
+    ],
+    "sources": [
+      "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/"
+    ],
+    "region": "Global"
+  },
+  {
+    "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+    "category": "AI industry",
+    "rank": 11,
+    "rationale": "Mistral AI's release of new MoE models highlights the trend towards more efficient AI architectures, which can enhance processing capabilities for retention marketing tools, leading to better customer insights.",
+    "signals": [
+      "Advancements in AI model efficiency",
+      "Potential applications in data processing",
+      "Implications for retention marketing tools"
+    ],
+    "sources": [
+      "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/"
+    ],
+    "region": "Global"
+  },
+  {
+    "title": "Bots have taken over the internet. The data confirms it",
+    "category": "AI industry",
+    "rank": 12,
+    "rationale": "The proliferation of bots online impacts digital marketing strategies, including retention marketing, as bots can skew analytics and engagement metrics, necessitating refined strategies to differentiate human from bot interactions.",
+    "signals": [
+      "Increase in online bot activity",
+      "Impact on digital engagement metrics",
+      "Challenges for marketing analytics"
+    ],
+    "sources": [
+      "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+    ],
+    "region": "Global"
+  },
+  {
+    "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+    "category": "AI in business",
+    "rank": 13,
+    "rationale": "While focused on biomedicine, Google's embedding model represents advances that could be applied to customer data platforms, enhancing data integration and personalization capabilities in retention marketing.",
+    "signals": [
+      "Advancements in embedding technology",
+      "Potential cross-industry applications",
+      "Implications for data integration"
+    ],
+    "sources": [
+      "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/"
+    ],
+    "region": "Global"
+  },
+  {
+    "title": "State Department takes systems offline amid cybersecurity investigation",
+    "category": "AI in business",
+    "rank": 14,
+    "rationale": "This highlights the ongoing cybersecurity challenges facing organizations utilizing AI technologies, emphasizing the need for robust security measures in AI-driven retention marketing platforms.",
+    "signals": [
+      "Cybersecurity vulnerabilities in AI systems",
+      "Need for enhanced AI security measures",
+      "Impact on business continuity"
+    ],
+    "sources": [
+      "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+    ],
+    "region": "Global"
+  }
+]
