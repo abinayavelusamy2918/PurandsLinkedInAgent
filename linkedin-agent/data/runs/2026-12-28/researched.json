@@ -1,0 +1,508 @@
+[
+  {
+    "trend": {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "category": "APAC commerce dynamics",
+      "rank": 1,
+      "rationale": "The cyber threats facing APAC are significant for retention marketing as they impact trust and data security, critical elements for customer retention strategies. The involvement of AI in these attacks highlights the need for robust AI ethics and security frameworks.",
+      "signals": [
+        "High cyber alert in APAC",
+        "AI-assisted attacks",
+        "Data breaches affecting millions"
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "claim": "High cyber alert in APAC",
+        "support": "The APAC region has been increasingly targeted by cybercriminals, with governments issuing high alerts.",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      },
+      {
+        "claim": "AI-assisted attacks",
+        "support": "Reports indicate a rise in AI-assisted attacks in the region, complicating defense mechanisms.",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+      }
+    ],
+    "statistics": [
+      "No specific statistics found on the number of AI-assisted attacks, but general increases in cyber threats are reported."
+    ],
+    "examples": [
+      "Recent data breaches in major APAC companies highlight vulnerabilities being exploited by cybercriminals."
+    ],
+    "recent_news": [
+      "Various APAC governments are enhancing cybersecurity measures in response to the heightened threat levels."
+    ],
+    "risks": [
+      "Continued cyber threats could erode consumer trust and impact retention efforts.",
+      "AI-assisted attacks could become more sophisticated, posing greater risks to data security."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "category": "Customer Data Platforms",
+      "rank": 2,
+      "rationale": "Data breaches directly impact the integrity of customer data platforms and highlight the importance of secure data management, a critical aspect of retention marketing.",
+      "signals": [
+        "Cyberattack on Vodafone",
+        "Compromise of customer information"
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "claim": "Cyberattack on Vodafone",
+        "support": "Vodafone confirmed that a cyberattack compromised some customer data, though limited in scope.",
+        "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+      }
+    ],
+    "statistics": [
+      "The breach affected a limited scope of customer information, according to Vodafone."
+    ],
+    "examples": [],
+    "recent_news": [
+      "Vodafone is implementing enhanced security measures to prevent future breaches."
+    ],
+    "risks": [
+      "Such breaches can damage customer trust, affecting retention and loyalty.",
+      "Data breaches highlight vulnerabilities in customer data platforms."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "North Korean crypto hacks reportedly powered by AI and social engineering",
+      "category": "AI startups",
+      "rank": 3,
+      "rationale": "The use of AI in cyberattacks highlights the dual-use nature of AI technologies and the importance of developing secure AI systems, directly impacting trust in AI solutions used in marketing and retention strategies.",
+      "signals": [
+        "AI-powered crypto hacks",
+        "Social engineering"
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "claim": "AI-powered crypto hacks",
+        "support": "Reports indicate that North Korean hackers are using AI technologies to enhance their crypto hacking capabilities.",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      }
+    ],
+    "statistics": [
+      "No specific statistics available on the scale or impact of these AI-powered hacks."
+    ],
+    "examples": [],
+    "recent_news": [
+      "Increased focus on AI's role in cybersecurity as a response to these developments."
+    ],
+    "risks": [
+      "AI-enabled hacks pose significant threats to financial systems and customer data security.",
+      "Potential erosion of trust in AI technologies used for legitimate purposes."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "category": "AI in business",
+      "rank": 4,
+      "rationale": "Ensuring AI models are secure and do not compromise cryptography is crucial for the safe deployment of AI in business processes, including customer data protection and retention marketing.",
+      "signals": [
+        "Google's AI model security",
+        "Cryptography concerns"
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "claim": "Google's AI model security",
+        "support": "Google is actively working to enhance the security of its AI models to prevent potential cryptographic vulnerabilities.",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "Google's announcement reflects growing concerns about AI's impact on cryptography and data security."
+    ],
+    "risks": [
+      "If not properly secured, AI models could inadvertently compromise cryptographic systems.",
+      "Trust in AI systems could be undermined if security measures are not effective."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Amazon finds an outside shopping bot it can live with",
+      "category": "AI in business",
+      "rank": 5,
+      "rationale": "The integration of AI shopping bots can enhance customer experience and retention by providing personalized shopping experiences, making it relevant for retention marketing strategies.",
+      "signals": [
+        "Amazon's AI shopping bot integration",
+        "Improved customer experiences"
+      ],
+      "sources": [
+        "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "Amazon's AI shopping bot integration",
+        "support": "Amazon has integrated an external AI shopping bot to enhance user experience and personalization.",
+        "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "The partnership aims to leverage AI for improved customer engagement and retention."
+    ],
+    "risks": [
+      "Dependence on third-party AI solutions could lead to potential data security issues.",
+      "AI-driven personalization must be carefully managed to avoid customer privacy concerns."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+      "category": "AI in business",
+      "rank": 6,
+      "rationale": "The release of high-context AI models like Gemini Helium can enhance conversational AI applications in customer engagement, crucial for retention marketing.",
+      "signals": [
+        "Google's high-context AI model",
+        "Applications in customer engagement"
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "claim": "Google's high-context AI model",
+        "support": "Google released the Gemini Helium model designed for high-context conversation applications.",
+        "url": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "The release is seen as a move to strengthen Google's position in AI-driven customer engagement solutions."
+    ],
+    "risks": [
+      "High-context AI models require substantial data inputs, which could raise privacy concerns.",
+      "Effectiveness of such models in real-world applications remains to be fully validated."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+      "category": "AI startups",
+      "rank": 7,
+      "rationale": "Advancements in AI for cybersecurity, like OpenAI's GPT-6.2 Cyber, are crucial for protecting customer data and maintaining trust, both essential for effective retention marketing.",
+      "signals": [
+        "OpenAI's cybersecurity AI model",
+        "High performance on ExploitBench Plus"
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "claim": "OpenAI's cybersecurity AI model",
+        "support": "OpenAI has developed a new AI model, GPT-6.2 Cyber, which excels in cybersecurity applications.",
+        "url": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/"
+      }
+    ],
+    "statistics": [
+      "GPT-6.2 Cyber scores 82.7% on ExploitBench Plus."
+    ],
+    "examples": [],
+    "recent_news": [
+      "The model's release marks a significant advancement in AI-driven cybersecurity solutions."
+    ],
+    "risks": [
+      "The effectiveness of AI models in real-world security scenarios may vary.",
+      "Potential misuse of advanced AI systems for malicious purposes."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX",
+      "category": "AI in business",
+      "rank": 8,
+      "rationale": "AI-driven hacking tools pose a significant threat to the security of business systems, making it imperative to develop robust security measures that protect customer data and retention efforts.",
+      "signals": [
+        "AI hacking tool used in cyberattack",
+        "Impact on healthcare systems"
+      ],
+      "sources": [
+        "https://www.techmeme.com/261227/p10#a261227p10"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "AI hacking tool used in cyberattack",
+        "support": "Orlando Health confirmed that an AI hacking tool was used in a recent cyberattack.",
+        "url": "https://www.techmeme.com/261227/p10#a261227p10"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "The attack highlights the growing use of AI in sophisticated cyber threats."
+    ],
+    "risks": [
+      "AI-driven attacks could become more prevalent and harder to defend against.",
+      "Healthcare systems must bolster security to protect sensitive patient data."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Walmart weds creator network, Connect to turn social content into ads",
+      "category": "CRM strategy and lifecycle messaging",
+      "rank": 9,
+      "rationale": "The integration of social content into ads can enhance customer engagement and retention, a core focus of retention marketing strategies.",
+      "signals": [
+        "Walmart's integration of social content",
+        "Enhanced customer engagement"
+      ],
+      "sources": [
+        "https://www.retaildive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886454/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "claim": "Walmart's integration of social content",
+        "support": "Walmart has integrated its creator network to transform social content into advertisements.",
+        "url": "https://www.retaildive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886454/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "This move is part of Walmart's strategy to increase engagement through personalized advertising."
+    ],
+    "risks": [
+      "The success of such initiatives depends on consumer acceptance and engagement.",
+      "Privacy concerns may arise from the use of personal social content in advertising."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Singapore files charges against Megaspeed under money laundering laws",
+      "category": "APAC commerce dynamics",
+      "rank": 10,
+      "rationale": "Legal actions in APAC against technology companies highlight the regulatory landscape's impact on business operations and customer trust, key factors in retention marketing.",
+      "signals": [
+        "Criminal charges against Megaspeed",
+        "Regulatory impact on tech companies"
+      ],
+      "sources": [
+        "https://www.techmeme.com/261227/p18#a261227p18"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "claim": "Criminal charges against Megaspeed",
+        "support": "Singapore has filed charges against Megaspeed for alleged money laundering activities.",
+        "url": "https://www.techmeme.com/261227/p18#a261227p18"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "The case underscores the regulatory scrutiny faced by tech companies in APAC."
+    ],
+    "risks": [
+      "Such legal actions can damage the reputation of companies and affect consumer trust.",
+      "Regulatory compliance becomes increasingly important for tech companies in the region."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "category": "APAC commerce dynamics",
+      "rank": 11,
+      "rationale": "Geopolitical tensions in APAC can disrupt supply chains and impact business operations, affecting customer retention and marketing strategies.",
+      "signals": [
+        "Chip export bill tensions",
+        "Potential impact on Taiwan"
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "claim": "Chip export bill tensions",
+        "support": "The proposed chip export bill has raised concerns about escalating tensions in the APAC region.",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "Geopolitical analysts are closely watching the situation for potential impacts on global supply chains."
+    ],
+    "risks": [
+      "Increased geopolitical tensions could disrupt supply chains, impacting businesses reliant on APAC manufacturing.",
+      "Potential military conflicts could have far-reaching economic consequences."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "category": "Product management for AI features",
+      "rank": 12,
+      "rationale": "Innovations in AI product management, such as the software overhaul of Rabbit R1, can drive enhancements in AI-powered marketing tools, impacting retention strategies.",
+      "signals": [
+        "Rabbit R1 software overhaul",
+        "Improvements in AI product management"
+      ],
+      "sources": [
+        "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.55,
+    "evidence": [
+      {
+        "claim": "Rabbit R1 software overhaul",
+        "support": "Rabbit R1 has undergone a significant software upgrade, enhancing its AI capabilities.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "The upgrade is expected to improve the product's performance in various AI-driven applications."
+    ],
+    "risks": [
+      "The success of the software overhaul depends on user adoption and satisfaction.",
+      "There may be initial technical challenges as the new software is rolled out."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Best AI Code Review Tools in 2026",
+      "category": "Product management for AI features",
+      "rank": 13,
+      "rationale": "Advancements in AI code review tools can enhance the development of AI features, crucial for refining marketing automation and retention strategies.",
+      "signals": [
+        "Top AI code review tools",
+        "Enhancements in AI development"
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "claim": "Top AI code review tools",
+        "support": "AI code review tools are becoming more sophisticated, aiding in the development of reliable AI applications.",
+        "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "Developers are increasingly using AI code review tools to enhance code quality and efficiency."
+    ],
+    "risks": [
+      "Reliance on AI tools for code review could lead to overconfidence in automated systems.",
+      "There is a need for continuous updates to keep AI tools effective and secure."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Mistral AI suffers cyberattack affecting Vibe sandboxes",
+      "category": "Customer Data Platforms",
+      "rank": 14,
+      "rationale": "Cyberattacks on AI companies like Mistral highlight vulnerabilities that can compromise customer data, impacting trust and retention strategies.",
+      "signals": [
+        "Cyberattack on Mistral AI",
+        "Potential exposure of sensitive data"
+      ],
+      "sources": [
+        "https://www.techmeme.com/261227/p14#a261227p14"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "claim": "Cyberattack on Mistral AI",
+        "support": "Mistral AI reported a cyberattack that affected its Vibe sandboxes, potentially exposing sensitive data.",
+        "url": "https://www.techmeme.com/261227/p14#a261227p14"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      "The incident has raised concerns about the security of AI-driven platforms and their ability to safeguard customer data."
+    ],
+    "risks": [
+      "Such attacks can severely damage company reputation and customer trust.",
+      "Ongoing cybersecurity challenges need to be addressed to protect sensitive information."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  }
+]
