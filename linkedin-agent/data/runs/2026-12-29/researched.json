@@ -1,0 +1,457 @@
+[
+  {
+    "trend": {
+      "title": "Major breach of Ansible's official registry",
+      "category": "AI in business",
+      "rank": 1,
+      "rationale": "This breach highlights the vulnerability of AI infrastructure and the importance of cybersecurity in maintaining trust and reliability, especially critical for retention marketing platforms handling sensitive customer data.",
+      "signals": [
+        "Cybersecurity breaches can lead to data leaks, affecting customer trust.",
+        "Ensuring robust security measures is crucial for platforms handling sensitive data."
+      ],
+      "sources": [
+        "https://lava.security/blog/ansible-galaxy-compromise",
+        "https://www.techmeme.com/261228/p21#a261228p21"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "claim": "Ansible's official registry was breached.",
+        "support": "Both Lava Security and Techmeme report on the breach, highlighting the extent of the compromise.",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Potential loss of customer trust due to data exposure.",
+      "Increased scrutiny and possible regulatory implications for similar platforms."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Robbyant, a Chinese AI company, raises ~$840M Series A",
+      "category": "AI startups",
+      "rank": 2,
+      "rationale": "Significant funding rounds in AI startups like Robbyant indicate robust growth and innovation in the APAC region, affecting competitive dynamics in AI-driven retention marketing.",
+      "signals": [
+        "Large funding rounds suggest confidence in AI's future and potential market impact."
+      ],
+      "sources": [
+        "https://www.techmeme.com/261228/p24#a261228p24"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "claim": "Robbyant raised ~$840M in Series A funding.",
+        "support": "Techmeme reports the substantial funding round, indicating significant investor confidence.",
+        "url": "https://www.techmeme.com/261228/p24#a261228p24"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Overvaluation risks due to large funding rounds.",
+      "Intense competition from other well-funded AI startups."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Anthropic removes a Claude Desktop 'fraud prevention' test",
+      "category": "AI in business",
+      "rank": 3,
+      "rationale": "The removal of a controversial feature from a major AI product highlights the delicate balance between security measures and user trust, crucial for customer retention strategies.",
+      "signals": [
+        "User trust is critical for the adoption of AI tools in sensitive operations.",
+        "Product adjustments based on user feedback are vital for maintaining customer loyalty."
+      ],
+      "sources": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "https://www.techmeme.com/261228/p23#a261228p23"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "claim": "Anthropic removed a fraud prevention test from Claude Desktop.",
+        "support": "Both the Claude support page and Techmeme confirm the removal of the feature due to user feedback.",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Potential backlash from users who valued the security feature.",
+      "Need for continuous user engagement to balance security and usability."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Amazon finds an outside shopping bot it can live with",
+      "category": "AI in business",
+      "rank": 4,
+      "rationale": "Amazon's integration of a third-party shopping bot reflects the growing importance of AI in enhancing e-commerce experiences, relevant for retention marketing through improved customer service.",
+      "signals": [
+        "AI-driven shopping experiences can improve customer satisfaction and retention.",
+        "Partnerships with AI technologies are becoming key strategies for large retailers."
+      ],
+      "sources": [
+        "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "Amazon integrated a third-party shopping bot.",
+        "support": "Reported by Retail Dive, Amazon's partnership showcases a strategic move to enhance user experience.",
+        "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Dependency on third-party solutions could introduce integration challenges.",
+      "Potential privacy concerns regarding data shared with third-party vendors."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Springer Nature websites offline for days after cyberattack",
+      "category": "AI in business",
+      "rank": 5,
+      "rationale": "Cyberattacks on large publishers like Springer Nature underline the ongoing challenges in data security, directly impacting digital platforms and their ability to retain customers.",
+      "signals": [
+        "Data security breaches can severely impact service availability and customer trust."
+      ],
+      "sources": [
+        "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+        "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.9,
+    "evidence": [
+      {
+        "claim": "Springer Nature's websites were offline for days following a cyberattack.",
+        "support": "Reports from The Verge and Science.org confirm the significant impact of the cyberattack.",
+        "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Long-term loss of user trust if security measures are not improved.",
+      "Potential financial losses due to downtime and remediation efforts."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "The 16 top e-commerce, retail, marketing startups from Disrupt Startup Battlefield",
+      "category": "AI startups",
+      "rank": 6,
+      "rationale": "New startups in e-commerce and marketing are crucial for innovation in retention marketing strategies, offering new tools and solutions for customer engagement and data utilization.",
+      "signals": [
+        "Emerging technologies from startups can disrupt existing market strategies."
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "claim": "TechCrunch highlighted 16 top startups in e-commerce, retail, and marketing.",
+        "support": "The article lists startups that could potentially disrupt current market strategies.",
+        "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "High failure rate of startups could affect the expected innovation impact.",
+      "Varying levels of market readiness among highlighted startups."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "category": "AI industry",
+      "rank": 7,
+      "rationale": "Geopolitical decisions on AI exports affect global AI development and market dynamics, influencing how companies in APAC strategize around AI capabilities and partnerships.",
+      "signals": [
+        "Government policies can significantly impact AI technology access and international trade dynamics."
+      ],
+      "sources": [
+        "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "claim": "Trump didn't sign but allowed AI export control bill to become law.",
+        "support": "The Verge reports on the geopolitical implications of the decision.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Potential for increased geopolitical tension affecting international trade.",
+      "Complexity in compliance for companies operating across borders."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "AI writing is everywhere: The year AI broke our faith in the written world",
+      "category": "AI in business",
+      "rank": 8,
+      "rationale": "The widespread use of AI-generated content raises questions about authenticity and trust in digital marketing, directly impacting customer engagement and retention strategies.",
+      "signals": [
+        "AI in content creation requires careful use to maintain audience trust."
+      ],
+      "sources": [
+        "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "AI writing's prevalence is impacting trust in digital content.",
+        "support": "The Verge discusses the cultural and business implications of AI-written content.",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Potential erosion of trust in content authenticity.",
+      "Challenges in distinguishing AI-generated from human-written content."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "category": "AI in business",
+      "rank": 9,
+      "rationale": "Understanding Gen Z's preferences and concerns about AI is crucial for businesses targeting this demographic, influencing how retention marketing strategies are designed.",
+      "signals": [
+        "Catering to generational preferences can enhance customer engagement and loyalty."
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "Hinge is adjusting its strategies to appeal to Gen Z's AI concerns.",
+        "support": "TechCrunch details the strategies Hinge is employing to engage an AI-wary Gen Z audience.",
+        "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Risk of missing broader audience expectations while focusing on Gen Z.",
+      "Potential backlash if strategies are not perceived as genuine."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "category": "AI in business",
+      "rank": 10,
+      "rationale": "Advancements in energy storage technology impact logistics and operational efficiencies, affecting how AI-driven platforms manage data centers and customer data.",
+      "signals": [
+        "Energy efficiency can be a competitive advantage for data-driven companies."
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "claim": "Energy storage technologies are advancing and becoming more significant.",
+        "support": "TechCrunch discusses the growth and future potential of energy storage solutions.",
+        "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Technological and economic challenges in scaling new energy solutions.",
+      "Potential regulatory and environmental impacts of new energy technologies."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "category": "AI industry",
+      "rank": 11,
+      "rationale": "Tensions around chip export controls can impact supply chains and technology availability in the APAC region, affecting the scalability and reliability of AI solutions.",
+      "signals": [
+        "Geopolitical tensions can disrupt technology supply chains and impact business continuity."
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "claim": "Trump warned that a chip export bill might provoke conflict with Taiwan.",
+        "support": "TechCrunch reports on Trump's comments regarding geopolitical risks associated with chip exports.",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Heightened geopolitical tensions could impact global supply chains.",
+      "Potential disruption to technology companies reliant on semiconductor imports."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "How Target is tailoring its holiday ads to reach last-minute shoppers",
+      "category": "Retention marketing",
+      "rank": 12,
+      "rationale": "Effective ad targeting strategies, especially during peak shopping periods, are essential for driving customer engagement and improving retention in competitive retail markets.",
+      "signals": [
+        "Targeted advertising can significantly enhance customer engagement and sales."
+      ],
+      "sources": [
+        "https://www.retaildive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886328/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "Target is customizing holiday ads for last-minute shoppers.",
+        "support": "Retail Dive reports on Target's strategy to tailor ads for increased effectiveness.",
+        "url": "https://www.retaildive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886328/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Potential for ad fatigue among consumers.",
+      "Challenges in accurately targeting the right audience segments."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Removing a fraud prevention test from Claude",
+      "category": "AI in business",
+      "rank": 13,
+      "rationale": "The removal of controversial security features in AI tools reflects the ongoing balance between security and user experience, impacting retention strategies in tech products.",
+      "signals": [
+        "Changes in security features can affect user trust and adoption rates."
+      ],
+      "sources": [
+        "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "https://www.techmeme.com/261228/p23#a261228p23"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.85,
+    "evidence": [
+      {
+        "claim": "Anthropic removed a fraud prevention test from Claude Desktop.",
+        "support": "Both the Claude support page and Techmeme confirm the removal of the feature due to user feedback.",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Potential backlash from users who valued the security feature.",
+      "Need for continuous user engagement to balance security and usability."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "category": "AI industry",
+      "rank": 14,
+      "rationale": "The increase in AI-related security vulnerabilities emphasizes the need for robust measures to protect customer data, crucial for retention marketing platforms.",
+      "signals": [
+        "Emerging AI technologies can introduce new security challenges that must be addressed."
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "AI technologies are leading to more security vulnerabilities.",
+        "support": "TechCrunch discusses the implications of AI advancement on security practices.",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "New security vulnerabilities could lead to data breaches.",
+      "Increased costs associated with security management and patching."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  }
+]
