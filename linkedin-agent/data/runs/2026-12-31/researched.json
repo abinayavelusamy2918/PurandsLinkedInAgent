@@ -1,0 +1,526 @@
+[
+  {
+    "trend": {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "category": "AI industry",
+      "rank": 1,
+      "rationale": "Security breaches in AI technologies can significantly impact consumer trust and regulatory scrutiny, particularly affecting customer data platforms and CRM strategies crucial to retention marketing.",
+      "signals": [
+        "FBI involvement highlights the severity of the breach.",
+        "Implications for data security in AI-driven marketing."
+      ],
+      "sources": [
+        "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "The FBI is investigating a code breach involving Google's Gemini AI.",
+        "support": "The source from The Verge discusses the investigation, indicating the seriousness of the breach.",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      {
+        "headline": "FBI investigates major AI code breach at Google.",
+        "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      }
+    ],
+    "risks": [
+      "Potential for increased regulatory scrutiny on AI technologies.",
+      "Impact on consumer trust in AI-driven platforms."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Australian grocer Woolworths loses ~AU$1B in sales after cyberattacks",
+      "category": "SaaS",
+      "rank": 2,
+      "rationale": "Cyberattacks affecting major retailers have direct implications for customer data security and trust—key elements in retention marketing strategies.",
+      "signals": [
+        "Massive financial losses due to cyberattacks.",
+        "Impact on customer trust and data security."
+      ],
+      "sources": [
+        "https://www.techmeme.com/261230/p38#a261230p38"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "claim": "Woolworths experienced significant financial losses due to cyberattacks.",
+        "support": "The Techmeme source reports on the financial impact, suggesting a loss of trust affecting sales.",
+        "url": "https://www.techmeme.com/261230/p38#a261230p38"
+      }
+    ],
+    "statistics": [
+      "Woolworths lost approximately AU$1 billion in sales."
+    ],
+    "examples": [],
+    "recent_news": [
+      {
+        "headline": "Woolworths suffers AU$1B loss in sales after cyberattacks.",
+        "link": "https://www.techmeme.com/261230/p38#a261230p38"
+      }
+    ],
+    "risks": [
+      "Long-term impact on brand reputation and customer loyalty.",
+      "Need for improved cybersecurity measures."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+      "category": "AI startups",
+      "rank": 3,
+      "rationale": "Advancements in lightweight AI models like TinyASR can enhance customer engagement on messaging platforms such as WhatsApp, impacting retention strategies.",
+      "signals": [
+        "New lightweight, efficient AI model.",
+        "Potential for improved customer interaction via messaging apps."
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "claim": "Telegram released a 34 MB speech recognition model.",
+        "support": "MarkTechPost article details the release and its potential applications.",
+        "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      {
+        "headline": "Telegram announces TinyASR model for efficient speech recognition.",
+        "link": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/"
+      }
+    ],
+    "risks": [
+      "Competition from other lightweight AI models.",
+      "Integration challenges with existing platforms."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Meta’s AI chief predicts a post-work society",
+      "category": "AI industry",
+      "rank": 4,
+      "rationale": "Claims about the future of AI and its societal impact are crucial for understanding long-term trends affecting consumer behavior and engagement strategies.",
+      "signals": [
+        "Significant predictions about AI's societal impact.",
+        "Potential shifts in consumer behavior and engagement."
+      ],
+      "sources": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.5,
+    "evidence": [
+      {
+        "claim": "Meta's AI chief predicts a shift towards a post-work society.",
+        "support": "The Verge article covers the prediction but lacks detailed evidence on feasibility.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      {
+        "headline": "Meta's AI chief discusses the potential of a post-work society.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      }
+    ],
+    "risks": [
+      "Speculative nature of the prediction.",
+      "Uncertainty about widespread societal adaptation."
+    ],
+    "verdict": "rejected",
+    "reject_reason": "The claim is speculative and lacks concrete evidence or a clear pathway towards realization."
+  },
+  {
+    "trend": {
+      "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+      "category": "AI startups",
+      "rank": 5,
+      "rationale": "Innovations in AI-driven image editing can enhance personalized marketing content, improving engagement and retention for consumer brands.",
+      "signals": [
+        "Advanced capabilities in image editing.",
+        "Potential for enhanced personalized marketing."
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "claim": "Alibaba released Qwen-Image-3.5 for advanced image editing.",
+        "support": "MarkTechPost provides details on the model's capabilities and applications.",
+        "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      {
+        "headline": "Alibaba's Qwen-Image-3.5 model to revolutionize image editing.",
+        "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+      }
+    ],
+    "risks": [
+      "Potential over-reliance on AI for creative tasks.",
+      "Need for user adaptation to new technologies."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Anthropic prioritizes security in AI R&D",
+      "category": "AI industry",
+      "rank": 6,
+      "rationale": "Focus on security in AI development is critical for maintaining consumer trust and regulatory compliance, affecting customer data platforms and CRM systems.",
+      "signals": [
+        "Emphasis on security in AI development.",
+        "Potential impact on consumer trust and compliance."
+      ],
+      "sources": [
+        "https://www.techmeme.com/261230/p36#a261230p36"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "Anthropic places focus on security in AI R&D.",
+        "support": "Techmeme discusses initiatives by Anthropic to enhance security in AI development.",
+        "url": "https://www.techmeme.com/261230/p36#a261230p36"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      {
+        "headline": "Anthropic emphasizes security in AI research and development.",
+        "link": "https://www.techmeme.com/261230/p36#a261230p36"
+      }
+    ],
+    "risks": [
+      "Potential delays in AI development due to increased security focus.",
+      "Balancing innovation with stringent security requirements."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Cryptographic vulnerabilities revealed by AI-assisted discoveries",
+      "category": "AI industry",
+      "rank": 7,
+      "rationale": "The revelation of cryptographic vulnerabilities by AI could impact data security practices in retention marketing, necessitating updates to customer data platforms.",
+      "signals": [
+        "Identification of cryptographic vulnerabilities.",
+        "Potential need for enhanced data security measures."
+      ],
+      "sources": [
+        "https://www.techmeme.com/261230/p32#a261230p32"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "AI-assisted discoveries have revealed cryptographic vulnerabilities.",
+        "support": "Techmeme reports on AI's role in identifying vulnerabilities, highlighting the need for improved security measures.",
+        "url": "https://www.techmeme.com/261230/p32#a261230p32"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      {
+        "headline": "AI unveils cryptographic vulnerabilities, urging security enhancements.",
+        "link": "https://www.techmeme.com/261230/p32#a261230p32"
+      }
+    ],
+    "risks": [
+      "Increased risk of data breaches if vulnerabilities are not addressed.",
+      "Challenges in rapidly updating security protocols."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Amazon partners with Instinct on AI shopping bot",
+      "category": "AI startups",
+      "rank": 8,
+      "rationale": "AI-driven shopping bots can streamline the customer purchase journey, potentially increasing engagement and retention for e-commerce platforms.",
+      "signals": [
+        "New partnership for AI-driven shopping experiences.",
+        "Potential for improved customer engagement and retention."
+      ],
+      "sources": [
+        "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "claim": "Amazon partners with Instinct to develop AI shopping bots.",
+        "support": "Retail Dive reports on the partnership, detailing the potential benefits for customer engagement.",
+        "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      {
+        "headline": "Amazon and Instinct collaborate on AI shopping bot.",
+        "link": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/"
+      }
+    ],
+    "risks": [
+      "Potential customer privacy concerns.",
+      "Dependence on AI for customer interactions."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Nvidia's potential withdrawal from AI company funding",
+      "category": "AI startups",
+      "rank": 9,
+      "rationale": "Changes in funding from key players like Nvidia could influence the development and deployment of AI technologies affecting retention marketing tools.",
+      "signals": [
+        "Potential shifts in AI company funding.",
+        "Impact on the development of AI technologies."
+      ],
+      "sources": [
+        "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "claim": "Nvidia may reduce funding for AI companies.",
+        "support": "The Verge discusses potential changes in Nvidia's investment strategy but lacks confirmation.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      {
+        "headline": "Speculation on Nvidia's AI funding strategies.",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      }
+    ],
+    "risks": [
+      "Uncertainty affecting startup planning and growth.",
+      "Potential slowdown in AI innovation."
+    ],
+    "verdict": "rejected",
+    "reject_reason": "The trend is speculative with no solid evidence confirming Nvidia's decision."
+  },
+  {
+    "trend": {
+      "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+      "category": "AI startups",
+      "rank": 5,
+      "rationale": "Innovations in AI-driven image editing can enhance personalized marketing content, improving engagement and retention for consumer brands.",
+      "signals": [
+        "Advanced capabilities in image editing.",
+        "Potential for enhanced personalized marketing."
+      ],
+      "sources": [
+        "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+      ],
+      "region": "APAC"
+    },
+    "confidence": 0.8,
+    "evidence": [
+      {
+        "claim": "Alibaba released Qwen-Image-3.5 for advanced image editing.",
+        "support": "MarkTechPost provides details on the model's capabilities and applications.",
+        "url": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      {
+        "headline": "Alibaba's Qwen-Image-3.5 model to revolutionize image editing.",
+        "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/"
+      }
+    ],
+    "risks": [
+      "Potential over-reliance on AI for creative tasks.",
+      "Need for user adaptation to new technologies."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "Snapchat’s new teen safety measures",
+      "category": "CRM strategy and lifecycle messaging",
+      "rank": 11,
+      "rationale": "Enhancements in user protection can influence consumer trust and engagement, vital for long-term retention strategies on digital platforms.",
+      "signals": [
+        "Introduction of strict safety measures.",
+        "Potential impact on user engagement and trust."
+      ],
+      "sources": [
+        "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.7,
+    "evidence": [
+      {
+        "claim": "Snapchat introduces new safety measures for teens.",
+        "support": "The Verge reports on the new measures and their potential impact on user engagement.",
+        "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      {
+        "headline": "Snapchat implements new safety measures for teens.",
+        "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement"
+      }
+    ],
+    "risks": [
+      "Potential decrease in user activity due to stricter regulations.",
+      "Challenge in balancing safety with user experience."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  },
+  {
+    "trend": {
+      "title": "WhatsApp REST API gateway in Rust",
+      "category": "WhatsApp commerce",
+      "rank": 12,
+      "rationale": "A robust API gateway can enhance commerce capabilities on WhatsApp, streamlining customer interactions and increasing retention.",
+      "signals": [
+        "New technology for WhatsApp commerce.",
+        "Potential for improved customer interactions."
+      ],
+      "sources": [
+        "https://github.com/imtaqin/waxum"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.6,
+    "evidence": [
+      {
+        "claim": "New WhatsApp REST API gateway developed in Rust.",
+        "support": "GitHub repository details the project but lacks widespread adoption evidence.",
+        "url": "https://github.com/imtaqin/waxum"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Limited adoption could affect impact on commerce.",
+      "Technical challenges in integration with existing systems."
+    ],
+    "verdict": "rejected",
+    "reject_reason": "The development is too niche and lacks evidence of significant adoption or impact."
+  },
+  {
+    "trend": {
+      "title": "Lifecycle Messaging Manager Agent on GitHub",
+      "category": "AI startups",
+      "rank": 13,
+      "rationale": "Open-source AI tools for lifecycle messaging can enhance customer engagement strategies, crucial for retention marketing.",
+      "signals": [
+        "Availability of new AI tools for messaging.",
+        "Potential to improve lifecycle messaging strategies."
+      ],
+      "sources": [
+        "https://github.com/bhaweshtibrewal/lifecycle-messaging-manager-agent"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.65,
+    "evidence": [
+      {
+        "claim": "New open-source AI tool for lifecycle messaging available on GitHub.",
+        "support": "GitHub repository provides access to the tool, indicating potential for strategy enhancement.",
+        "url": "https://github.com/bhaweshtibrewal/lifecycle-messaging-manager-agent"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [],
+    "risks": [
+      "Potential complexity in integrating open-source tools.",
+      "Adoption may be limited to technically proficient users."
+    ],
+    "verdict": "rejected",
+    "reject_reason": "The tool is niche and lacks evidence of widespread impact or adoption."
+  },
+  {
+    "trend": {
+      "title": "Walmart turns social content into ads",
+      "category": "Retention marketing",
+      "rank": 14,
+      "rationale": "Leveraging social content for advertising can enhance customer engagement and retention, particularly in retail marketing strategies.",
+      "signals": [
+        "Integration of social content into ad strategies.",
+        "Potential to improve customer engagement."
+      ],
+      "sources": [
+        "https://www.retaildive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886454/"
+      ],
+      "region": "Global"
+    },
+    "confidence": 0.75,
+    "evidence": [
+      {
+        "claim": "Walmart is integrating social content into its ad strategies.",
+        "support": "Retail Dive discusses Walmart's strategy and its potential impact on customer engagement.",
+        "url": "https://www.retaildive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886454/"
+      }
+    ],
+    "statistics": [],
+    "examples": [],
+    "recent_news": [
+      {
+        "headline": "Walmart leverages social content for enhanced advertising.",
+        "link": "https://www.retaildive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886454/"
+      }
+    ],
+    "risks": [
+      "Potential backlash from customers over perceived invasiveness.",
+      "Challenges in measuring direct impact on sales."
+    ],
+    "verdict": "accepted",
+    "reject_reason": ""
+  }
+]
